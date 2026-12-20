@@ -1,7 +1,7 @@
 class Solution:
     def twoSum(self, numbers: list[int], target: int) -> list[int]:
         l, r = 0, len(numbers) - 1
-        for i in range(r+1):
+        while l < r:
             print((numbers[l], numbers[r]))
             if (numbers[l] + numbers[r]) == target:
                 return [l+1, r+1]
